@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Resume</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .resume-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .resume-header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #2c3e50;
+        }
+        .resume-header p {
+            margin: 5px 0;
+            font-size: 1.1em;
+        }
+        .resume-header a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        .resume-header a:hover {
+            text-decoration: underline;
+        }
+        .resume-section {
+            margin-bottom: 25px;
+        }
+        .resume-section h2 {
+            font-size: 1.5em;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .job, .project, .education {
+            margin-bottom: 20px;
+        }
+        .job h3, .project h3, .education h3 {
+            margin: 0;
+            font-size: 1.2em;
+            color: #34495e;
+        }
+        .job .date, .project .date, .education .date {
+            float: right;
+            font-style: italic;
+            color: #7f8c8d;
+        }
+        .job .company, .education .institution {
+            font-weight: bold;
+            color: #555;
+        }
+        ul {
+            padding-left: 20px;
+            list-style-type: disc;
+        }
+        .skills-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        .skills-list li {
+            background: #ecf0f1;
+            border-radius: 5px;
+            padding: 5px 10px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+        @media print {
+            body {
+                padding: 0;
+                font-size: 10pt;
+            }
+            .resume-header a {
+                text-decoration: none;
+                color: #000;
+            }
+            .skills-list li {
+                border: 1px solid #ccc;
+            }
+            a[href]:after {
+                content: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-header">
+        <h1>Your Name</h1>
+        <p>City, State | Phone Number | <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+        <p><a href="https://your-linkedin-profile.com">LinkedIn</a> | <a href="https://github.com/your-github-username">GitHub</a> | <a href="https://your-portfolio-website.com">Portfolio</a></p>
+    </div>
+
+    <div class="resume-section">
+        <h2>Summary</h2>
+        <p>
+            Highly motivated and detail-oriented Software Developer with [Number] years of experience in [Your Key Technologies]. Proven ability to design, develop, and deploy robust and scalable applications. Seeking to leverage my expertise in [Specific Skill] to contribute to a challenging and innovative team.
+        </p>
+    </div>
+
+    <div class="resume-section">
+        <h2>Experience</h2>
+        <div class="job">
+            <h3>Senior Software Engineer</h3>
+            <p class="date">Jan 2022 - Present</p>
+            <p class="company">Tech Company Inc. - City, State</p>
+            <ul>
+                <li>Led the development of a new customer-facing feature using React and Node.js, resulting in a 20% increase in user engagement.</li>
+                <li>Architected and implemented a microservices-based backend, improving system scalability and reducing latency by 30%.</li>
+                <li>Mentored junior developers and conducted code reviews to ensure high-quality code standards.</li>
+            </ul>
+        </div>
+        <div class="job">
+            <h3>Software Engineer</h3>
+            <p class="date">Jun 2019 - Dec 2021</p>
+            <p class="company">Another Tech Co. - City, State</p>
+            <ul>
+                <li>Developed and maintained RESTful APIs for the company's flagship product, serving over 1 million requests per day.</li>
+                <li>Collaborated with a cross-functional team to deliver new features on an agile schedule.</li>
+                <li>Wrote unit and integration tests, increasing code coverage from 70% to 90%.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="resume-section">
+        <h2>Education</h2>
+        <div class="education">
+            <h3>Bachelor of Science in Computer Science</h3>
+            <p class="date">Aug 2015 - May 2019</p>
+            <p class="institution">University of Technology - City, State</p>
+            <p>GPA: 3.8/4.0</p>
+        </div>
+    </div>
+
+    <div class="resume-section">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li>JavaScript (ES6+)</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>Django</li>
+            <li>SQL (PostgreSQL)</li>
+            <li>NoSQL (MongoDB)</li>
+            <li>Docker</li>
+            <li>AWS</li>
+            <li>Git & GitHub</li>
+            <li>Agile Methodologies</li>
+        </ul>
+    </div>
+
+    <div class="resume-section">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Personal Portfolio Website</h3>
+            <p class="date">2024</p>
+            <p>Developed a responsive personal portfolio website using HTML, CSS, and JavaScript to showcase my projects and skills. Deployed on GitHub Pages.</p>
+        </div>
+        <div class="project">
+            <h3>E-commerce Platform API</h3>
+            <p class="date">2023</p>
+            <p>Designed and built a RESTful API for a fictional e-commerce platform using Django Rest Framework. Implemented features like user authentication, product catalog, and order processing.</p>
+        </div>
+    </div>
+
+</body>
+</html>
